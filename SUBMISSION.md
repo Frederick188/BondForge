@@ -102,7 +102,7 @@ improvements include caching unchanged schedules, batch valuation,
 persistent market-data storage, curve-based pricing and load testing
 before selecting infrastructure changes.
 
-## 8. AI Assistance Audit Log (Mandatory)
+## 8. AI Assistance Audit Log 
 
 **Tool used:** OpenAI ChatGPT (GPT-6), for architecture guidance,
 implementation support, debugging, test design and documentation.
