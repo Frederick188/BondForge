@@ -11,6 +11,8 @@ analytics and price-elasticity-of-demand estimation through a modular
 architecture. It provides a Streamlit dashboard for interactive analysis
 and a FastAPI backend for programmatic access.
 
+Streamlit link: https://bondforge.streamlit.app/
+
 ------------------------------------------------------------------------
 
 ## 1. Problem Statement
